@@ -1,12 +1,12 @@
 # 100936405_comp3123_labtest2 – Weather App
 
-COMP 3123 Full Stack Development I, Lab Test 2
+COMP 3123 Full Stack Development I, Lab Test 2  
 Zelda Peltier (100936405)
 
 ## Description
 A React weather app that shows the current weather and a 5 day forecast for any city. It loads Toronto by default, and you can search any city or switch between °C and °F. The background theme changes with the weather condition and day/night.
 
-**Live app:** _add Vercel link here_
+**Live app:** https://100936405-comp3123-labtest2.vercel.app  
 **GitHub:** https://github.com/HylianQueen/100936405_comp3123_labtest2
 
 ## API used
@@ -35,7 +35,20 @@ City, country, day, date and local time, weather icon, temperature, condition an
 To deploy on Vercel, add `VITE_WEATHER_API_KEY` as an environment variable in the project settings.
 
 ## Screenshots
-_Screenshots added below._
+**App on load (Toronto)**
+![Toronto](screenshots/1_toronto.jpg)
+
+**Search feature (Tokyo)**
+![Tokyo](screenshots/2_tokyo.jpg)
+
+**°C / °F switch**
+![Fahrenheit](screenshots/3_fahrenheit.jpg)
+
+**City not found message**
+![Error](screenshots/4_error.jpg)
+
+**Hosted on Vercel**
+![Vercel](screenshots/6_vercel.jpg)
 
 ## Notes and assumptions
 - Uses metric units by default; the °C/°F button switches to imperial.
